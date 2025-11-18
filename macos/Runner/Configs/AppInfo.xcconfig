@@ -5,10 +5,17 @@
 // 'flutter create' template.
 
 // The application's name. By default this is also the title of the Flutter window.
+<<<<<<< HEAD
 PRODUCT_NAME = assignment3
 
 // The application's bundle identifier
 PRODUCT_BUNDLE_IDENTIFIER = com.example.assignment3
+=======
+PRODUCT_NAME = lab_task
+
+// The application's bundle identifier
+PRODUCT_BUNDLE_IDENTIFIER = com.example.labTask
+>>>>>>> 3b7b146417b777ff1d6613a13c2d469ba99fa9e7
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2025 com.example. All rights reserved.

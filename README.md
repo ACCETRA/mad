@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # assignment3
+=======
+# lab_task
+>>>>>>> 3b7b146417b777ff1d6613a13c2d469ba99fa9e7
 
 A new Flutter project.
 

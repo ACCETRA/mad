@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="assignment3"
+=======
+        android:label="lab_task"
+>>>>>>> 3b7b146417b777ff1d6613a13c2d469ba99fa9e7
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

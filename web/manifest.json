@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "assignment3",
     "short_name": "assignment3",
+=======
+    "name": "lab_task",
+    "short_name": "lab_task",
+>>>>>>> 3b7b146417b777ff1d6613a13c2d469ba99fa9e7
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

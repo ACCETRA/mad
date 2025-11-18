@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"assignment3", origin, size)) {
+=======
+  if (!window.Create(L"lab_task", origin, size)) {
+>>>>>>> 3b7b146417b777ff1d6613a13c2d469ba99fa9e7
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);
