@@ -1,17 +1,33 @@
+# Travel Guide (Flutter)
 
-# travelagent
+A Flutter travel-guide app for a mobile application development course.
 
-A new Flutter project.
+## Screens
 
-## Getting Started
+- **Home:** a hero image and a destination search box. Searching with an empty
+  box asks for a destination; otherwise it confirms the trip. **Clear** resets
+  the field.
+- **Destinations:** ten popular cities with short descriptions.
+- **About:** information about the app.
 
-This project is a starting point for a Flutter application.
+You can switch screens from the bottom navigation bar or the side drawer.
 
-A few resources to get you started if this is your first Flutter project:
+## Run it
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Checks
+
+```bash
+flutter analyze
+flutter test   # search validation, search confirmation, destinations tab
+```
+
+## Other folders
+
+`task1/`, `untitled/`, `TaskAlpha/` and `project/` are separate course
+exercises kept in this repository. They are excluded from the travel app's
+analysis.
