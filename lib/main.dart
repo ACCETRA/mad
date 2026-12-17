@@ -5,7 +5,7 @@ void main() {
 }
 
 class TravelGuideApp extends StatelessWidget {
-  const TravelGuideApp({Key? key}) : super(key: key);
+  const TravelGuideApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -26,7 +26,7 @@ class TravelGuideApp extends StatelessWidget {
 }
 
 class MainScreen extends StatefulWidget {
-  const MainScreen({Key? key}) : super(key: key);
+  const MainScreen({super.key});
 
   @override
   State<MainScreen> createState() => _MainScreenState();
@@ -130,7 +130,7 @@ class _MainScreenState extends State<MainScreen> {
 
 // HOME SCREEN
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({Key? key}) : super(key: key);
+  const HomeScreen({super.key});
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -293,7 +293,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             backgroundColor: Colors.green,
                           ),
                         );
-                        print('Searching for: $destination');
+                        debugPrint('Searching for: $destination');
                       }
                     },
                     icon: const Icon(Icons.search),
@@ -311,7 +311,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   child: TextButton.icon(
                     onPressed: () {
                       _destinationController.clear();
-                      print('Destination cleared');
+                      debugPrint('Destination cleared');
                       ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(
                           content: Text('Destination cleared!'),
@@ -343,7 +343,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
 // LIST SCREEN
 class ListScreen extends StatelessWidget {
-  const ListScreen({Key? key}) : super(key: key);
+  const ListScreen({super.key});
 
   final List<Map<String, String>> destinations = const [
     {
@@ -458,7 +458,7 @@ class ListScreen extends StatelessWidget {
 
 // ABOUT SCREEN
 class AboutScreen extends StatelessWidget {
-  const AboutScreen({Key? key}) : super(key: key);
+  const AboutScreen({super.key});
 
   final List<Map<String, String>> landmarks = const [
     {
